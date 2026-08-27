@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gateloop · Governance-first coding agent</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header><span class="mark">G</span><div><h1>Gateloop</h1><p>Governance-first coding agent harness</p></div><span id="health" class="pill">checking</span></header>
+  <main>
+    <section class="hero">
+      <div><span class="eyebrow">DECIDE · GATE · ACT · VERIFY</span><h2>让每一步代码操作<br>先经过确定性治理。</h2><p>危险动作被拒绝或暂停，测试结果回灌主循环，所有决策形成审计时间线。</p></div>
+      <div class="metric-grid"><div><strong>5</strong><span>工具</span></div><div><strong>3</strong><span>风险等级</span></div><div><strong>100%</strong><span>动作过闸</span></div><div><strong>0</strong><span>框架循环</span></div></div>
+    </section>
+    <div class="columns">
+      <section class="panel">
+        <h3>新建任务</h3>
+        <label for="goal">开发目标</label>
+        <textarea id="goal" placeholder="例如：读取项目结构，修复测试失败并运行 pytest 验证"></textarea>
+        <div class="actions"><button id="run">运行真实 Agent</button><button id="demo" class="secondary">运行离线演示</button></div>
+        <p id="notice" class="notice"></p>
+        <details><summary>OpenAI 凭据</summary><label for="secret">API Key（提交后不回显）</label><input id="secret" type="password" autocomplete="off"><div class="actions"><button id="save-key" class="small">保存/更新</button><button id="delete-key" class="small danger">删除</button></div><p id="key-status"></p></details>
+      </section>
+      <section class="panel"><div class="title-row"><h3>任务</h3><button id="refresh" class="icon">↻</button></div><div id="tasks" class="task-list"><p class="muted">尚无任务</p></div></section>
+    </div>
+    <section class="panel timeline-panel"><div class="title-row"><h3>审计时间线</h3><span id="selected" class="muted">选择一个任务</span></div><div id="timeline" class="timeline"></div></section>
+  </main>
+  <footer>Gateloop 0.1 · Every action crosses the gate.</footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
