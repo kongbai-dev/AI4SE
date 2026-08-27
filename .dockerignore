@@ -1,0 +1,10 @@
+.git
+.venv
+.gateloop
+__pycache__
+.pytest_cache
+tests
+docs
+*.db
+credentials.json
+

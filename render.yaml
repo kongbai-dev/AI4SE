@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: gateloop
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GATELOOP_MODEL
+        value: gpt-4.1-mini
+      - key: GATELOOP_WORKSPACE
+        value: /workspace
+      - key: GATELOOP_STATE_DIR
+        value: /data
+    disk:
+      name: gateloop-data
+      mountPath: /data
+      sizeGB: 1
+

@@ -1,0 +1,10 @@
+{
+  "workspace_root": ".",
+  "max_steps": 12,
+  "command_timeout_seconds": 30,
+  "max_output_chars": 12000,
+  "allowed_commands": ["python", "python3", "pytest", "ruff", "mypy", "git", "npm", "node"],
+  "writable_extensions": [".py", ".js", ".ts", ".tsx", ".json", ".toml", ".yaml", ".yml", ".md", ".txt", ".css", ".html"],
+  "protected_paths": [".git", ".env", ".gateloop"]
+}
+
