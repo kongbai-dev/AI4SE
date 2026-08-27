@@ -4,7 +4,7 @@ install:
 	python -m pip install -e ".[dev]"
 
 lint:
-	python -m ruff check src tests
+	python -m ruff check src tests scripts
 
 test:
 	python -m pytest --cov=gateloop --cov-report=term-missing
@@ -17,4 +17,3 @@ run:
 
 build:
 	python -m build
-

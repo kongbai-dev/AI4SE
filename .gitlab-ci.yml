@@ -16,7 +16,7 @@ before_script:
 lint:
   stage: lint
   script:
-    - python -m ruff check src tests
+    - python -m ruff check src tests scripts
 
 unit-test:
   stage: test
@@ -50,4 +50,3 @@ docker-build:
   before_script: []
   script:
     - docker build -t gateloop:$CI_COMMIT_SHORT_SHA .
-
