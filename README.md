@@ -2,7 +2,9 @@
 
 Gateloop 是一个**治理优先的 Coding Agent Harness**。它把 LLM 限定为“提出下一步动作”的决策器，主循环、工具执行、工作区围栏、风险分级、人工审批、反馈回灌、记忆与停机全部由本项目代码实现；未使用 LangChain AgentExecutor、AutoGen、CrewAI 等现成 Agent 循环。
 
-> 当前交付状态：代码、WebUI、Docker、CI 配置和离线演示均可用；**线上 URL 尚未创建**，部署后请把 `https://<your-service>.onrender.com` 替换为实际地址，并在 `docs/DEPLOYMENT_EVIDENCE.md` 记录证据。
+> 当前交付状态：代码、WebUI、Docker/CI 配置和离线演示均可用；**WebUI 未部署到公网**，当前只有经过验证的本地运行地址。真实证据和未完成项记录在 `docs/DEPLOYMENT_EVIDENCE.md`。
+
+远程源码仓库：[https://github.com/kongbai-dev/AI4SE](https://github.com/kongbai-dev/AI4SE)。真实证据与未完成项见 [`docs/DEPLOYMENT_EVIDENCE.md`](docs/DEPLOYMENT_EVIDENCE.md)。
 
 ## 1. 项目简介
 
@@ -117,7 +119,7 @@ docker run --rm -p 8000:8000 \
 - 前后端结构：FastAPI 同源托管 REST API 和静态 WebUI，无跨域依赖。
 - 配置：仓库根目录已有 `render.yaml`；在平台 Secret 中设置 `GATELOOP_OPENAI_API_KEY`。
 - CI/CD：GitLab CI 执行 lint、`unit-test`、wheel 构建和 Docker 构建。
-- WebUI URL：`待部署（https://<your-service>.onrender.com）`。
+- WebUI URL：未部署到公网；本地运行地址为 `http://127.0.0.1:8000`。
 
 部署与取证步骤见 [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)。
 
@@ -162,4 +164,3 @@ gateloop/
 - pytest（MIT）、pytest-cov（MIT）、HTTPX（BSD-3-Clause）、Ruff（MIT）
 
 项目源码采用 MIT License。依赖版本范围记录在 `pyproject.toml`，正式发布前应生成锁文件与 SBOM。
-

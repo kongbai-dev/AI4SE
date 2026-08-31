@@ -1,0 +1,30 @@
+Gateloop evidence summary
+Verified at: 2026-09-01 Asia/Shanghai
+Repository: https://github.com/kongbai-dev/AI4SE
+
+[Git remote refs]
+main                    d35f9866a8898ba759b03a7490f81d79f7adcc84
+ci/delivery             69dc0228b6b23d547f5a5c4d542b67daff7ff461
+feature/harness-core    05a6a8dd5a0b662e23a002a19ef947a5fd1a12d5
+feature/web-ui          a17dcd80a5e80042dadffd266326a5bbfe983b30
+
+[Automated verification]
+pytest                  22 passed
+statement coverage      82%
+ruff                    All checks passed
+delivery structure      19 required files; 20 test functions
+mock harness demo       exit code 0; 4/4 assertions true
+
+[Local WebUI]
+URL                     http://127.0.0.1:8765/
+GET /                   HTTP 200
+GET /health             HTTP 200
+health payload          {"status":"ok","version":"0.1.0"}
+render evidence         local-webui-2026-09-01.png
+
+[Not completed]
+public WebUI deployment no
+remote CI run           no
+real PR/MR              no
+independent reviewer    no
+Docker image/digest     no (Docker Desktop daemon unavailable)
